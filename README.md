@@ -56,4 +56,4 @@ The CNN clearly outperforms Logistic Regression because convolutional layers lea
 - Testing on Fashion-MNIST and CIFAR-10
 
 ## Author
-Your Name | AI/ML Student
+Muhammad Faizan | AI/ML Student
